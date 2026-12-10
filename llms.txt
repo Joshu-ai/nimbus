@@ -1,0 +1,20 @@
+# Nimbus
+
+> Nimbus is a one-person web design and AI video ad studio in Cleburne, Texas, run by Joshua York. It builds websites for local businesses across Dallas-Fort Worth and makes AI video ads for local businesses and funded software companies. The first video ad is a free sample.
+
+## Services
+
+- Websites: Starter $1,500 (up to 5 pages, about 2 weeks, 2 revision rounds), Growth $2,800 (up to 10 pages, about 4 weeks, 3 revision rounds, online booking with deposits, reminder texts, Google reviews, a page per service), Pro $4,500 (up to 15 pages, about 6 weeks, 4 revision rounds, price calculator, memberships and gift cards, pages for up to 5 nearby cities, first 3 months of the Care Plan). One-time prices before Texas sales tax. 50% deposit to start, the rest at launch.
+- Care Plan: $150 a month, optional, month to month. Hosting and SSL, daily backups and security updates, uptime fixes, up to 1 hour of edits a month and a monthly report.
+- Video ads: short AI-made ads for social media, written and edited by hand and checked frame by frame. For DFW businesses and funded software companies. The first ad is a free sample, with no obligation.
+
+## Facts
+
+- Based in Cleburne, Texas. Serves Dallas, Fort Worth, Arlington, Burleson, Cleburne and the rest of Dallas-Fort Worth; software clients anywhere.
+- Clients own their domain, content, and the design and code made for their site once it is paid in full.
+- Nimbus does not guarantee rankings, traffic or bookings.
+
+## Contact
+
+- Email: joshualef369@proton.me
+- Website: https://joshu-ai.github.io/nimbus/
