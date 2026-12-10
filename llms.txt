@@ -5,6 +5,7 @@
 ## Services
 
 - Websites: Starter $1,500 (up to 5 pages, about 2 weeks, 2 revision rounds), Growth $2,800 (up to 10 pages, about 4 weeks, 3 revision rounds, online booking with deposits, reminder texts, Google reviews, a page per service), Pro $4,500 (up to 15 pages, about 6 weeks, 4 revision rounds, price calculator, memberships and gift cards, pages for up to 5 nearby cities, first 3 months of the Care Plan). One-time prices before Texas sales tax. 50% deposit to start, the rest at launch.
+- Free website demo: local businesses can see a free demo of their homepage, built with their real services and reviews, before paying anything.
 - Care Plan: $150 a month, optional, month to month. Hosting and SSL, daily backups and security updates, uptime fixes, up to 1 hour of edits a month and a monthly report.
 - Video ads: short AI-made ads for social media, written and edited by hand and checked frame by frame. For DFW businesses and funded software companies. The first ad is a free sample, with no obligation.
 
